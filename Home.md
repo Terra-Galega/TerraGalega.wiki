@@ -1,7 +1,8 @@
 # Terra Galega Wiki
 
 ## Diagrama de Clases
-<a href="https://github.com/user-attachments/assets/2ea42d29-34ce-4ffb-a220-a1b77fa1d4b0"> <img width="1024" height="785" alt="Diagrama de clases-terraGalega-v1" src="https://github.com/user-attachments/assets/3deaa112-8eef-408f-9d08-a9c59cda4851" /></a>
+
+<a href="https://github.com/user-attachments/assets/2ea42d29-34ce-4ffb-a220-a1b77fa1d4b0"> <img width="4096" height="3121" alt="Clases terragalega v1" src="https://github.com/user-attachments/assets/35eabe47-10fa-4b62-9355-3aade5c944a1" /></a>
 
 
 ## Diagrama Entidad Relación
