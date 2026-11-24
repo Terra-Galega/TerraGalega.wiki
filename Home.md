@@ -1,14 +1,6 @@
 # Terra Galega Wiki
-
-## Diagrama de Clases
-
-<a href="https://github.com/user-attachments/assets/2ea42d29-34ce-4ffb-a220-a1b77fa1d4b0"> <img width="1024" height="782" alt="Clases terragalega v1" src="https://github.com/user-attachments/assets/35eabe47-10fa-4b62-9355-3aade5c944a1" /></a>
-
-
-## Diagrama Entidad Relación
-<a href="https://github.com/user-attachments/assets/6c472017-ec60-475b-8461-2965782c9229">
-  <img width="1200" alt="TerraGalegaDatabase ERD" src="https://github.com/user-attachments/assets/6c472017-ec60-475b-8461-2965782c9229" />
-</a>
+##Documentación 
+https://livejaverianaedu-my.sharepoint.com/:w:/g/personal/sa_ibanez_javeriana_edu_co/cQpjt9UxroXiSIutdtfF2KvtEgUDVM18wJ7N7-u-ODV3Hd-DWw
 
 
 ## Paleta de Colores
